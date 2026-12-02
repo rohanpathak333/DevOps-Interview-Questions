@@ -7,9 +7,6 @@ A **Pod** is the smallest deployable unit in Kubernetes. The pod lifecycle descr
 **1. Pending** 
 
    - Pod is accepted by Kubernetes but containers are not yet running. 
-
-   - 
-
       - Reasons: 
 
       - Image is downloading 
